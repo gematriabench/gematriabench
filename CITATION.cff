@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as follows:"
+authors:
+  - family-names: "Perepechaev"
+    given-names: "Artem"
+title: "GematriaBench: A Benchmark for Gematria-Based Numerical Reasoning"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/gematriabench/gematriabench"
+keywords:
+  - "large language models"
+  - "benchmark"
+  - "numerical reasoning"
+  - "gematria"
+  - "evaluation"
