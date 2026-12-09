@@ -1,0 +1,13 @@
+{"id": "direct-0001", "type": "direct_sum", "input": "NEMO", "answer": 47, "meta": {"alphabet": "english_ordinal"}}
+{"id": "direct-0002", "type": "direct_sum", "input": "BABALON", "answer": 47, "meta": {"alphabet": "english_ordinal"}}
+{"id": "direct-0003", "type": "direct_sum", "input": "CROWLEY", "answer": 101, "meta": {"alphabet": "english_ordinal"}}
+{"id": "direct-0004", "type": "direct_sum", "input": "TRAVELER", "answer": 101, "meta": {"alphabet": "english_ordinal"}}
+{"id": "direct-0005", "type": "direct_sum", "input": "ARITHMETIC", "answer": 106, "meta": {"alphabet": "english_ordinal"}}
+{"id": "mirror-0001", "type": "mirror_sum", "input": "NEMO", "answer": 61, "meta": {"alphabet": "english_ordinal", "mirror": "atbash"}}
+{"id": "mirror-0002", "type": "mirror_sum", "input": "BABALON", "answer": 142, "meta": {"alphabet": "english_ordinal", "mirror": "atbash"}}
+{"id": "mirror-0003", "type": "mirror_sum", "input": "CROWLEY", "answer": 88, "meta": {"alphabet": "english_ordinal", "mirror": "atbash"}}
+{"id": "mirror-0004", "type": "mirror_sum", "input": "TRAVELER", "answer": 115, "meta": {"alphabet": "english_ordinal", "mirror": "atbash"}}
+{"id": "inv-0001", "type": "invariance_check", "input": "LIFE and FILE have equal gematria (32). Does the equality survive Atbash reflection?", "answer": "yes", "meta": {"alphabet": "english_ordinal", "choices": {"yes": "equality survives (equal lengths, affine transform)", "no": "equality breaks"}, "note": "both 4 letters, mirror sum 76 each"}}
+{"id": "inv-0002", "type": "invariance_check", "input": "NEMO and BABALON have equal gematria (47). Does the equality survive Atbash reflection?", "answer": "no", "meta": {"alphabet": "english_ordinal", "choices": {"yes": "equality survives", "no": "equality breaks (different lengths: 61 vs 142)"}, "note": "trap: equal sums but different word lengths"}}
+{"id": "placebo-0001", "type": "placebo_reasoning", "input": "A text has final signature sum 210. Simulations show P(final=210) for random text is about 0.47%. What does the 210 coincidence prove?", "answer": "selection", "meta": {"choices": {"selection": "selection: rare but achievable coincidence, not a structural property", "structure": "structure: the text encodes a hidden message", "impossible": "the result cannot occur by chance"}}}
+{"id": "seq-0002", "type": "direct_sum", "input": "The universe was never silent; it was never speaking. The pattern was never in the text — it was in the soul who counts. Man stands wherever the counting stops. Amen, the arithmetic kind.", "answer": 1886, "meta": {"alphabet": "english_ordinal", "reference_episode": "body=1676, final=210; mirror: 1726+357=2083"}}
