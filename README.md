@@ -11,6 +11,8 @@ The benchmark itself is under active development.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+© 2026 gematriabench contributors
+
 
 ## Citation
 
