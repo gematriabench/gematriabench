@@ -27,4 +27,4 @@ If you use GematriaBench in your research, please cite it (see [CITATION.cff](CI
 }
 ```
 ## Contact
-Artem Perepechaev — [gematriabench.com](https://gematriabench.com) (coming soon)
+Artem Perepechaev — [gematriabench.com](https://gematriabench.com)
